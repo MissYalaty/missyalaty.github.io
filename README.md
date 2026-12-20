@@ -1,1 +1,1 @@
-Portfolio & Live Client Demos for Miss Yalaty
+Portfolio & Live Client Demos 
