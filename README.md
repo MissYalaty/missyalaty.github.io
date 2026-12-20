@@ -1,2 +1,1 @@
-# missyalaty.github.io
-Professional portfolio showcasing my skills, projects, experience and professional development.
+Portfolio & live client demos for Miss Yalaty
